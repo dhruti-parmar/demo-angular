@@ -1,0 +1,23 @@
+/* home.component.css */
+
+/* Container spacing */
+.container {
+  margin-top: 30px;
+}
+
+/* Jumbotron-like card */
+.jumbotron {
+  background-color: #f8f9fa; /* Light gray background */
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Text styling */
+.jumbotron p {
+  font-size: 1.1rem;
+  color: #343a40; /* Dark gray text */
+  margin: 0;
+}
